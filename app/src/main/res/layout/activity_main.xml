@@ -1,0 +1,102 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7F6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Menu"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1F1F1F"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- MENU 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="#E8F0EC"
+            android:padding="16dp"
+            android:text="🍽 Food"
+            android:textSize="16sp"
+            android:textColor="#2F3E36"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- MENU 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="#E3ECE7"
+            android:padding="16dp"
+            android:text="🥤 Drinks"
+            android:textSize="16sp"
+            android:textColor="#2F3E36"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- MENU 3 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="#DEE7E2"
+            android:padding="16dp"
+            android:text="🍰 Dessert"
+            android:textSize="16sp"
+            android:textColor="#2F3E36"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- MENU 4 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="#D9E3DD"
+            android:padding="16dp"
+            android:text="🔥 Special Menu"
+            android:textSize="16sp"
+            android:textColor="#2F3E36"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- MENU 5 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="#D4DED8"
+            android:padding="16dp"
+            android:text="⭐ Best Seller"
+            android:textSize="16sp"
+            android:textColor="#2F3E36"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- MENU 6 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="#CFDAD3"
+            android:padding="16dp"
+            android:text="🆕 New Items"
+            android:textSize="16sp"
+            android:textColor="#2F3E36"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- MENU 7 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="#CAD6CE"
+            android:padding="16dp"
+            android:text="📦 Packages"
+            android:textSize="16sp"
+            android:textColor="#2F3E36"/>
+
+    </LinearLayout>
+
+</ScrollView>
